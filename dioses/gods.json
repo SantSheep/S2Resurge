@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Anubis",
+    "class": "Mago",
+    "role": "Daño",
+    "year": 2012
+  },
+  {
+    "name": "Zeus",
+    "class": "Mago",
+    "role": "Daño",
+    "year": 2012
+  },
+  {
+    "name": "Morrigan",
+    "class": "Mago",
+    "role": "Utility",
+    "year": 2017
+  },
+  {
+    "name": "Thor",
+    "class": "Guerrero",
+    "role": "Jungla",
+    "year": 2012
+  }
+]

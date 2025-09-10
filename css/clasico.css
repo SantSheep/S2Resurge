@@ -1,0 +1,25 @@
+.clasico-game h1 {
+  color: #fbc26b;
+  font-weight: bold;
+}
+
+#guessInput {
+  border: 2px solid #fbc26b;
+}
+
+#guessBtn {
+  background-color: #fbc26b;
+  color: #19162b;
+  border: none;
+}
+
+#guessBtn:hover {
+  background-color: #e0a84f;
+  color: #fff;
+}
+
+/* Mensaje final */
+#gameMessage {
+  font-size: 1.2rem;
+  color: #fbc26b;
+}
