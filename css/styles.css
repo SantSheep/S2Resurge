@@ -1,0 +1,97 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #19162b; /* mismo color que usas, evita ver blanco */
+}
+
+#logo_text {
+    color: #fbc26b ;
+}
+
+/*-----------------------------Navbar------------------------------*/
+nav {
+    background-color: #19162b;
+    padding: 0px;
+}
+
+.navbar-brand span {
+  font-size: 1.25rem;
+}
+
+#menu_text {
+    color: #fbc26b ;
+}
+/* Estilo normal del menú */
+.navbar-nav .nav-link {
+  color: #fbc26b !important;
+}
+
+/* Hover */
+.navbar-nav .nav-link:hover {
+  background-color: #fbc26b;
+  color: #19162b !important;
+}
+/* Estado activo o cuando el dropdown está abierto */
+.navbar-nav .nav-link:focus,
+.navbar-nav .nav-link:active,
+.navbar-nav .show > .nav-link {
+  color: #fbc26b !important;   /* mantener texto dorado */
+  background-color: transparent !important; /* sin fondo raro */
+}
+
+.dropdown-menu {
+  background-color: rgba(25, 22, 43, 0.85); /* Color base + transparencia */
+  border: none; /* Quitar borde blanco feo */
+  backdrop-filter: blur(6px); /* Efecto de difuminado detrás (opcional) */
+}
+
+
+/* Items del dropdown */
+.dropdown-menu .dropdown-item {
+  background-color: transparent;
+  color: #fbc26b;
+  padding: 0.75rem 1rem;     /* ajusta altura de cada item */
+  transition: all 0.3s ease;
+}
+
+/* Hover en items */
+.dropdown-menu .dropdown-item:hover {
+  background-color: #fbc26b; /* fondo dorado */
+  color: #19162b;            /* texto oscuro */
+}
+
+/* carrusel */
+
+/* Hace que el carrusel sea alto como un banner */
+#demo {
+  width: 100%;          /* ocupa todo el ancho */
+  height: 60vh;         /* 80% de la altura de la pantalla */
+  overflow: hidden;     /* oculta lo que sobresalga */
+}
+
+#demo .carousel-inner,
+#demo .carousel-item {
+  height: 100%;
+}
+
+#demo .carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     /* recorta imagen para llenar el espacio sin deformarse */
+}
+
+/* Footer limpio */
+footer {
+  margin: 0 !important;
+  padding: 2rem 0;
+  border: none !important;   /* elimina cualquier borde superior */
+  background: #19162b;       /* asegura que tenga el color correcto */
+  color: #fbc26b;
+}
+
+/* Reset interno del footer */
+footer * {
+  margin: 0;
+  padding: 0;
+}              /* elimina padding innecesario */
+

@@ -1,0 +1,102 @@
+/* Fondo principal */
+.smitedle-home {
+min-height: 100vh; /* pantalla completa */
+  background: linear-gradient(
+      rgba(25, 22, 43, 0.8), 
+      rgba(25, 22, 43, 0.8)
+    ),
+    url("/image/smitedlefondo.png") center center / cover no-repeat;
+  color: #fbc26b;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Título principal */
+.smitedle-home h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #fbc26b;
+}
+
+/* Tarjetas de modo */
+.mode-card {
+  background: rgba(251, 194, 107, 0.1);
+  border: 2px solid #fbc26b;
+  border-radius: 12px;
+  padding: 2rem 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+/* Hover tarjetas */
+.mode-card:hover {
+  background: #fbc26b;
+  color: #19162b;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+/* Textos dentro */
+.mode-card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+.mode-card p {
+  font-size: 1rem;
+}
+
+
+/* Fondo detrás del contenido (titulo + tarjetas) */
+.smitedle-content {
+  background: rgba(25, 22, 43, 0.85); /* panel oscuro traslúcido */
+  border: 2px solid #fbc26b;           /* borde amarillo */
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  max-width: 1200px;
+  width: 100%;
+}
+
+.mode-card {
+  position: relative;
+  background: #19162b; /* morado oscuro base */
+  border: 2px solid #fbc26b;
+  border-radius: 12px;
+  padding: 2rem 1rem;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  height: 100%;
+  overflow: hidden;
+  color: #fbc26b;
+  z-index: 1;
+}
+
+/* Pseudo-elemento para la imagen */
+.mode-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  filter: blur(2px) brightness(0.9);
+  transition: opacity 0.4s ease;
+  z-index: -1;
+}
+
+/* Texto al hacer hover */
+.mode-card:hover {
+  color: #fff;
+  transform: translateY(-5px);
+}
+
+.mode-card:hover::before {
+  opacity: 100;
+  background-image: var(--bg-image);
+}
+
+footer {
+    margin: 0px;
+}
