@@ -1,25 +1,72 @@
-.clasico-game h1 {
-  color: #fbc26b;
+/*-----------------------------------Cajas------------------------------------*/
+
+.result-box {
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  margin: 0 auto;     /*  centra la caja dentro de la celda */
+  border-radius: 8px;
   font-weight: bold;
+  text-align: center;
+  transform: rotateY(90deg);
+  opacity: 0;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+  backface-visibility: hidden;
 }
 
-#guessInput {
-  border: 2px solid #fbc26b;
+.result-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
 }
 
-#guessBtn {
-  background-color: #fbc26b;
+
+
+/* Correcto = verde, Incorrecto = rojo */
+.result-correct {
+  background-color: #28a745; /* verde */
+  color: white;
+}
+
+.result-wrong {
+  background-color: #dc3545; /* rojo */
+  color: white;
+}
+
+.result-partial {
+  background-color: #ffc107; /* amarillo */
   color: #19162b;
-  border: none;
 }
 
-#guessBtn:hover {
-  background-color: #e0a84f;
-  color: #fff;
+
+/* Imagen de dios */
+.result-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  object-fit: cover;
 }
 
-/* Mensaje final */
+
+#resultsTable {
+  display: none;
+}
+
 #gameMessage {
-  font-size: 1.2rem;
-  color: #fbc26b;
+  color: #fbc26b; /* amarillo del estilo */
+  font-size: 1.3rem;
+  display: none;  /* oculto hasta ganar */
+}
+
+#gameActions button {
+  margin: 5px;
+}
+
+
+.mb-4 {
+  color: #ffc107;
 }

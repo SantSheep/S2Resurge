@@ -1,26 +1,44 @@
 [
   {
     "name": "Anubis",
-    "class": "Mago",
-    "role": "Daño",
-    "year": 2012
-  },
-  {
-    "name": "Zeus",
-    "class": "Mago",
-    "role": "Daño",
-    "year": 2012
-  },
-  {
-    "name": "Morrigan",
-    "class": "Mago",
-    "role": "Utility",
-    "year": 2017
+    "image": "../image/emoji.png",
+    "role": "Mago",
+    "pantheon": "Egipcio",
+    "race": "Humanoide",
+    "lane": "Mid",
+    "year": 2012,
+    "height": "1.90m"
   },
   {
     "name": "Thor",
-    "class": "Guerrero",
-    "role": "Jungla",
-    "year": 2012
+    "image": "../image/emoji.png",
+    "role": "Asesino",
+    "pantheon": "Nordico",
+    "race": "Humano",
+    "lane": "Jungla / Solo",
+    "year": 2012,
+    "height": "1.85m"
+  },
+
+  {
+    "name": "Zeus",
+    "image": "../image/emoji.png",
+    "role": "Mago",
+    "pantheon": "Griego",
+    "race": "Humano",
+    "lane": "Mid",
+    "year": 2012,
+    "height": "1.85m"
+  },
+
+  {
+    "name": "Susano",
+    "image": "../image/emoji.png",
+    "role": "Asesino",
+    "pantheon": "Japones",
+    "race": "Humano",
+    "lane": "Jungla",
+    "year": 2012,
+    "height": "1.85m"
   }
 ]
