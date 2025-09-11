@@ -3,6 +3,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     const response = await fetch("../dioses/gods.json");
     const gods = await response.json();
 
+    // ⬇️ Aquí inicializamos autocompletado
+    initAutocomplete("guessInput", "guessBtn", gods);
+
     let lastGod = null;
     let secret = pickSecret(gods);
 

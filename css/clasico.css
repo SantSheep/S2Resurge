@@ -1,3 +1,20 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  /* Imagen de fondo */
+  background: 
+    linear-gradient(rgba(25, 22, 43, 0.85), rgba(25, 22, 43, 0.85)), 
+    url("../image/clasico.jpeg"); /* cambia la ruta por tu imagen */
+
+  background-size: cover;                 /* que cubra toda la pantalla */
+  background-position: center;            /* centrada */
+  background-attachment: fixed;           /* efecto parallax */
+  color: #fbc26b;                       /* texto amarillo */
+}
+
+
 /*-----------------------------------Cajas------------------------------------*/
 
 .result-box {
@@ -70,3 +87,45 @@
 .mb-4 {
   color: #ffc107;
 }
+
+/* Autocompletado con imagen */
+.suggestions-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #19162b;
+  border: 1px solid #fbc26b;
+  max-height: 200px;
+  overflow-y: auto;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  display: none;
+}
+
+.suggestion-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+  color: #fbc26b;
+}
+
+.suggestion-item:hover {
+  background: #fbc26b;
+  color: #19162b;
+}
+
+.suggestion-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+
+
+

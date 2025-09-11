@@ -1,0 +1,168 @@
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+
+  /* Imagen de fondo */
+  background: 
+    linear-gradient(rgba(25, 22, 43, 0.85), rgba(25, 22, 43, 0.85)), 
+    url("../image/clasico.jpeg"); /* cambia la ruta por tu imagen */
+
+  background-size: cover;                 /* que cubra toda la pantalla */
+  background-position: center;            /* centrada */
+  background-attachment: fixed;           /* efecto parallax */
+  color: #fbc26b;                       /* texto amarillo */
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.title {
+  margin-bottom: 20px;
+  font-size: 2em;
+  color: #fbc26b;
+}
+
+.game-box {
+  background: rgba(25, 22, 43, 0.9);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 100%;
+  max-width: 500px;
+}
+
+.search-container {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+#guessInput {
+  width: 70%;
+  padding: 10px;
+  border: 2px solid #fbc26b;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+}
+
+#guessBtn {
+  background: #fbc26b;
+  color: #19162b;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#guessBtn:hover {
+  background: #e0a84f;
+}
+
+.emoji-container {
+  font-size: 2.5rem;
+  margin: 150px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.game-message {
+  margin-top: 20px;
+  font-size: 1.2em;
+  font-weight: bold;
+  display: none;
+}
+
+.result-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.result-img.fail {
+  filter: grayscale(100%);
+}
+
+.game-actions {
+  margin-top: 20px;
+}
+
+.game-actions button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+#retryBtn {
+  background: #fbc26b;
+  color: #19162b;
+}
+
+#homeBtn {
+  background: #444;
+  color: #fbc26b;
+}
+
+
+.suggestions-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: #19162b;
+  border: 1px solid #fbc26b;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+
+  /* Ajustes clave */
+  max-height: 300px;   /* 👈 permite ver hasta varios dioses */
+  overflow-y: auto;    /* 👈 activa scroll solo si se pasa de 300px */
+  display: none;
+}
+
+
+.suggestions-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.suggestions-list::-webkit-scrollbar-thumb {
+  background: #fbc26b;
+  border-radius: 3px;
+}
+
+
+.suggestion-item {
+  display: flex;            /* 👈 pone img y texto en fila */
+  align-items: center;      /* centra verticalmente */
+  gap: 10px;                /* espacio entre img y texto */
+  padding: 6px 10px;
+  cursor: pointer;
+  color: #fbc26b;
+}
+
+.suggestion-item:hover {
+  background: #fbc26b;
+  color: #19162b;
+}
+
+.suggestion-img {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  object-fit: cover;
+  flex-shrink: 0;           /* evita que la imagen se estire */
+}

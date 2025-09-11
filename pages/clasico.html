@@ -36,8 +36,8 @@
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" id="menu_text" class="nav-link menu-text" href="#" role="button" data-bs-toggle="dropdown">Smitedle</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Clasico</a></li>
-              <li><a class="dropdown-item" href="#">Emoji</a></li>
+              <li><a class="dropdown-item" href="/pages/clasico.html">Clasico</a></li>
+              <li><a class="dropdown-item" href="/pages/emoji.html">Emoji</a></li>
               <li><a class="dropdown-item" href="#">Silueta</a></li>
               <li><a class="dropdown-item" href="#">¿Quien es morrigan?</a></li>
             </ul>
@@ -55,11 +55,16 @@
  <main class="clasico-game container my-5 text-center">
     <h1 class="mb-4">Smitedle - Clásico</h1>
 
-    <!-- Input de búsqueda -->
-    <div class="input-group mb-4 w-75 mx-auto">
+   <!-- Input de búsqueda -->
+    <div class="input-group mb-4 w-75 mx-auto search-container">
       <input type="text" id="guessInput" class="form-control" placeholder="Escribe el nombre de un dios..." />
       <button class="btn btn-primary" id="guessBtn">Probar</button>
+
+      <!-- Lista de sugerencias -->
+
+      <ul id="suggestions" class="suggestions-list"></ul>
     </div>
+
 
     <!-- Tabla de intentos -->
     <table class="table table-dark align-middle" id="resultsTable">
@@ -124,6 +129,7 @@
 
   <!--                  Bootstrap 5 JS                  -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/autocompletar.js"></script>
   <script src="../js/smitedle.js"></script>
   <script src="../js/clasico.js"></script>
 </body>

@@ -7,7 +7,8 @@
     "race": "Humanoide",
     "lane": "Mid",
     "year": 2012,
-    "height": "1.90m"
+    "height": "1.90m",
+    "emojis": ["🏺", "🌌", "🐺", "⚖️", "⚰️"]
   },
   {
     "name": "Thor",
@@ -17,7 +18,8 @@
     "race": "Humano",
     "lane": "Jungla / Solo",
     "year": 2012,
-    "height": "1.85m"
+    "height": "1.85m",
+    "emojis": ["💪", "⚡", "🔨", "🐐", "🛡️"]
   },
 
   {
@@ -28,7 +30,8 @@
     "race": "Humano",
     "lane": "Mid",
     "year": 2012,
-    "height": "1.85m"
+    "height": "1.85m",
+    "emojis": ["🌩️", "🦅", "👑", "⚡", "🏛️"]
   },
 
   {
@@ -39,6 +42,7 @@
     "race": "Humano",
     "lane": "Jungla",
     "year": 2012,
-    "height": "1.85m"
+    "height": "1.85m",
+    "emojis": ["🌊", "⚔️", "🐉", "🌪️", "🍶"]
   }
 ]
